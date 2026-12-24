@@ -6,7 +6,7 @@ AI 产品经理，喜欢把想法做成可以体验的作品，也记录技术�
 
 🌐 [个人网站](https://wanchenghhh.github.io/) · 📝 公众号：椀程说 · 📮 yangwanchengchn@163.com
 
-🔭 **正在做：** 企业知识中台（RAG）、AI work 工作台
+🔭 **正在做：** Dify 工作流 × RAG 的 AI 数据应用（下一稿 · 内容复盘台、电商 AI 智能分析师）
 
 🧭 **关注：** Agent、世界模型、AI 产品体验
 
@@ -19,9 +19,11 @@ AI 产品经理，喜欢把想法做成可以体验的作品，也记录技术�
 ### 🤖 AI 应用
 
 <table>
-<tr><th width="200" align="left">项目名称</th><th width="560" align="left">项目简介</th><th width="190" align="left">技术栈</th></tr>
-<tr><td><a href="https://github.com/wanchenghhh/zhixu-knowledge-hub">知序知识中台</a></td><td>企业知识中台，支持知识导入、检索、重排和流式问答。</td><td>React<br>FastAPI<br>LangChain</td></tr>
-<tr><td><a href="https://github.com/wanchenghhh/SAYO">职场沟通伙伴</a></td><td>帮助初入职场的用户应对沟通场景。</td><td>JavaScript</td></tr>
+<tr><th width="200" align="left">项目名称</th><th width="480" align="left">项目简介</th><th width="150" align="left">技术栈</th><th width="120" align="left">体验</th></tr>
+<tr><td><a href="https://github.com/wanchenghhh/next-draft">下一稿 · 内容复盘台</a></td><td>把公众号、小红书、知乎、B站的数据放到一起复盘，看清哪篇真正带来了粉丝和线索，并告诉你下一篇该怎么改。</td><td>Dify<br>MySQL<br>ECharts</td><td>本地运行</td></tr>
+<tr><td><a href="https://github.com/wanchenghhh/ecommerce-ai-analyst">电商 AI 智能分析师</a></td><td>用自然语言问电商数据，返回 SQL 查询结果、可交互图表与经营结论；商品知识类问题由 RAG 检索回答。</td><td>React<br>Dify<br>RAGFlow</td><td>本地运行</td></tr>
+<tr><td><a href="https://github.com/wanchenghhh/temple-guide-agent">寺庙寻访向导</a></td><td>带着心愿，找到适合自己的寺庙：北京 30 座寺庙的对话式寻访向导，每条事实都能对回来源。</td><td>Python<br>FastAPI<br>LangGraph</td><td><a href="https://temple-guide.onrender.com/">在线体验</a></td></tr>
+<tr><td><a href="https://github.com/wanchenghhh/SAYO">职场沟通伙伴</a></td><td>帮助初入职场的用户应对沟通场景。</td><td>JavaScript</td><td><a href="https://wanchenghhh.github.io/SAYO/">在线体验</a></td></tr>
 </table>
 
 ### 🧰 工作流工具
@@ -30,14 +32,19 @@ AI 产品经理，喜欢把想法做成可以体验的作品，也记录技术�
 <tr><th width="200" align="left">项目名称</th><th width="560" align="left">项目简介</th><th width="190" align="left">形式</th></tr>
 <tr><td><a href="https://github.com/wanchenghhh/productbreakingdown">AI 产品拆解</a></td><td>AI 产品拆解 Skill，结构化输出产品拆解报告。</td><td>Skill</td></tr>
 <tr><td><a href="https://github.com/wanchenghhh/gis-project-docs">GIS 项目文档助手</a></td><td>编写与检查 GIS 项目文档，支持实施方案、工作总结和一致性检查。</td><td>Skill</td></tr>
+<tr><td><a href="https://github.com/wanchenghhh/study-notes-skill">学习笔记整理器</a></td><td>把课堂源码与学习材料整理成结构化学习笔记，支持一键发布到飞书文档。</td><td>Skill</td></tr>
+<tr><td><a href="https://github.com/wanchenghhh/review-card-skill">复习卡片生成器</a></td><td>把学习笔记与课程代码浓缩成背诵复习卡片，正面提问、背面答案 + 最小代码示例。</td><td>Skill</td></tr>
+<tr><td><a href="https://github.com/wanchenghhh/python-classroom-workbench">AI 产品开发工具包</a></td><td>面向非技术产品经理的 AI 产品开发工具包：你只管想清楚要做什么，写代码、做界面、部署上线交给编码 AI。</td><td>工具包</td></tr>
 </table>
 
-### 🎨 网页设计
+### 🎨 网页与演示
 
 <table>
 <tr><th width="200" align="left">项目名称</th><th width="560" align="left">项目简介</th><th width="190" align="left">体验</th></tr>
 <tr><td><a href="https://github.com/wanchenghhh/earth-letters">地球来信</a></td><td>从太空出发，探索真实地点的影像与地理故事。</td><td><a href="https://wanchenghhh.github.io/earth-letters/">在线体验</a></td></tr>
 <tr><td><a href="https://github.com/wanchenghhh/webpagedesign">准了星空概念页</a></td><td>星空产品概念落地页，包含星盘与交互演示。</td><td><a href="https://wanchenghhh.github.io/webpagedesign/">在线体验</a></td></tr>
+<tr><td><a href="https://github.com/wanchenghhh/moyuliu-report">摸鱼流 · 产品汇报</a></td><td>Token Lab 小组「摸鱼流」产品汇报翻页稿，支持键盘翻页、全屏与提词。</td><td><a href="https://wanchenghhh.github.io/moyuliu-report/">在线体验</a></td></tr>
+<tr><td><a href="https://github.com/wanchenghhh/ai-decks">AI 演示合集</a></td><td>集中管理 HTML 汇报演示：人工智能发展史、RAG 知识库演进。</td><td><a href="https://wanchenghhh.github.io/ai-decks/">在线体验</a></td></tr>
 </table>
 
 ---
@@ -71,4 +78,6 @@ AI 产品经理，喜欢把想法做成可以体验的作品，也记录技术�
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Dify](https://img.shields.io/badge/Dify-1C64F2?style=flat-square&logo=dify&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
